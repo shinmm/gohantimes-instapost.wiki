@@ -1,4 +1,5 @@
 Welcome to the gohantimes-instapost wiki!
 
 
-Git workflow I use
+## Here is the Git workflow I use in detail!
+### https://github.com/shinmm/gohantimes-instapost/wiki/Git-workflow
